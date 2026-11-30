@@ -19,7 +19,8 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
-    company: 'Atida | Mifarma',
+    company: 'Atida Mifarma',
+    logo: '/img/companies/atida-mifarma.svg',
     role: { es: 'Data Engineer', en: 'Data Engineer' },
     period: { from: '2026-12', to: null },
     location: { es: 'Albacete, España', en: 'Albacete, Spain' },
