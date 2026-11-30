@@ -42,7 +42,7 @@ export const education: EducationItem[] = [
   },
   {
     institution: 'IES Juan Bosco',
-    href: 'https://iesjuanbosco.es/index.php/departamentos-fp/informatica?set_color=orange',
+    href: 'https://iesjuanbosco.es/',
     title: {
       es: 'C.F.G.S. en Administración de Sistemas Informáticos en Red',
       en: 'Higher Vocational Diploma in Network Systems Administration',
