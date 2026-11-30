@@ -33,12 +33,12 @@ export const profile: SiteProfile = {
   },
   about: [
     {
-      es: 'Soy Ingeniero de Datos en Tragsatec, dentro del proyecto ImpulsaDATA para la Dirección General del Dato. Construyo y opero pipelines ETL con Python y SQL que integran, validan y publican la información de los catálogos de datos de 22 ministerios y organismos públicos.',
-      en: 'I am a Data Engineer at Tragsatec, working on the ImpulsaDATA project for the Spanish Data Directorate. I build and run Python and SQL ETL pipelines that integrate, validate and publish the data catalog information of 22 Spanish ministries and public bodies.',
+      es: 'Soy Data Engineer en Atida | Mifarma. En Tragsatec trabajé en el proyecto ImpulsaDATA para la Dirección General del Dato. Construí y operé pipelines ETL con Python y SQL que integran, validan y publican la información de los catálogos de datos de 22 ministerios y organismos públicos.',
+      en: 'I am a Data Engineer at Atida | Mifarma. At Tragsatec I worked on the ImpulsaDATA project for the Spanish Data Directorate. I built and ran Python and SQL ETL pipelines that integrate, validate and publish the data catalog information of 22 Spanish ministries and public bodies.',
     },
     {
-      es: 'Cubro el ciclo completo: modelar y transformar datos en PostgreSQL y Oracle, automatizar controles de calidad y desplegar en desarrollo, pruebas y producción. Dentro del proyecto AgoraData lidero el desarrollo de la interfaz web que permite a la oficina del dato configurar, programar y supervisar el Conversor de Metadatos. Trabajo con Java, Spring Boot, Vaadin y PostgreSQL.',
-      en: 'I cover the full cycle: modeling and transforming data in PostgreSQL and Oracle, automating quality checks and deploying to development, test and production. Within the AgoraData project, I lead development of the web interface that lets the data office configure, schedule and monitor metadata conversion jobs. I work with Java, Spring Boot, Vaadin and PostgreSQL.',
+      es: 'Cubrí el ciclo completo: modelar y transformar datos en PostgreSQL y Oracle, automatizar controles de calidad y desplegar en desarrollo, pruebas y producción. Dentro del proyecto AgoraData lideré el desarrollo de la interfaz web que permite a la oficina del dato configurar, programar y supervisar el Conversor de Metadatos. Trabajé con Java, Spring Boot, Vaadin y PostgreSQL.',
+      en: 'I covered the full cycle: modeling and transforming data in PostgreSQL and Oracle, automating quality checks and deploying to development, test and production. Within the AgoraData project, I led development of the web interface that lets the data office configure, schedule and monitor metadata conversion jobs. I worked with Java, Spring Boot, Vaadin and PostgreSQL.',
     },
     {
       es: 'El Máster en Big Data y Computación en la Nube me ha dado práctica con Databricks, Spark, Kafka, Airflow y AWS, y la certificación CAPM, método para planificar alcance, riesgos y entregas. Con Codex y Claude Code trabajo a partir de criterios de aceptación, reviso el código, compruebo los cambios con pruebas y documento las correcciones que puedo reutilizar.',
