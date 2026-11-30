@@ -21,17 +21,27 @@ export const experiences: Experience[] = [
   {
     company: 'Atida Mifarma',
     logo: '/img/companies/atida-mifarma.svg',
-    role: { es: 'Data Engineer', en: 'Data Engineer' },
+    role: { es: 'Ingeniero de Datos', en: 'Data Engineer' },
     period: { from: '2026-12', to: null },
     location: { es: 'Albacete, España', en: 'Albacete, Spain' },
-    summary: { es: 'Me incorporé el 9 de diciembre de 2026.', en: 'I joined on 9 December 2026.' },
+    summary: { es: 'Trabajo con el equipo europeo de datos para apoyar las decisiones de negocio en varios mercados.', en: 'I work with the European data team to support business decisions across markets.' },
     highlights: {
       es: [
+        'Mantengo pipelines en Apache Airflow para que finanzas, operaciones y marketing dispongan de datos para sus análisis.',
+        'Colaboro en el modelado de tablas y vistas en BigQuery para que los equipos europeos calculen sus indicadores con definiciones comunes.',
+        'Preparo conjuntos de datos para que los equipos comerciales exploren ventas e indicadores de negocio en Apache Superset.',
+        'Especifico contratos de datos para que los equipos de análisis y los agentes de IA puedan interpretar los mismos datos.',
+        'Integro herramientas MCP para dar acceso a los datos y preparo pruebas para evaluar las respuestas de los agentes de IA.',
       ],
       en: [
+        'Orchestrate data pipelines in Apache Airflow to supply finance, operations and marketing teams with data for analysis.',
+        'Model tables and views in BigQuery with colleagues across Europe so teams calculate business metrics using shared definitions.',
+        'Prepare datasets for commercial teams to explore sales figures and business metrics in Apache Superset.',
+        'Specify data contracts so analysts and AI agents can interpret shared datasets consistently across markets.',
+        'Integrate MCP tools for data access and develop evaluations to check how AI agents respond to business questions.',
       ],
     },
-    tags: [],
+    tags: ['Apache Airflow', 'BigQuery', 'Apache Superset', 'MCP'],
   },
   {
     company: 'Tragsatec',

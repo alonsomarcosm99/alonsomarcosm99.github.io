@@ -33,7 +33,7 @@ export const profile: SiteProfile = {
   },
   about: [
     {
-      es: 'Soy Data Engineer en Atida Mifarma. En Tragsatec trabajé en el proyecto ImpulsaDATA para la Dirección General del Dato. Construí y operé pipelines ETL con Python y SQL que integran, validan y publican la información de los catálogos de datos de 22 ministerios y organismos públicos.',
+      es: 'Soy Ingeniero de Datos en Atida Mifarma. En Tragsatec trabajé en el proyecto ImpulsaDATA para la Dirección General del Dato. Construí y operé pipelines ETL con Python y SQL que integran, validan y publican la información de los catálogos de datos de 22 ministerios y organismos públicos.',
       en: 'I am a Data Engineer at Atida Mifarma. At Tragsatec I worked on the ImpulsaDATA project for the Spanish Data Directorate. I built and ran Python and SQL ETL pipelines that integrate, validate and publish the data catalog information of 22 Spanish ministries and public bodies.',
     },
     {
