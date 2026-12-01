@@ -1,8 +1,3 @@
-// Mapea una etiqueta de tecnología a un icono de Iconify (set simple-icons)
-// y su color de marca oficial. Solo slugs verificados como presentes.
-// El orden importa: la primera regla que casa, gana.
-// Devuelve null si no hay icono apropiado (se renderiza un chip plano).
-
 export interface TechIcon {
   /** Slug de icono de marca (iconify); ausente para tecnologías sin logo oficial. */
   icon?: string;
@@ -200,6 +195,9 @@ const textDocs: { test: (s: string) => boolean; doc: string }[] = [
 
 // Icono lucide de respaldo por categoría, para chips sin logo de marca.
 const fallbacks: { test: (s: string) => boolean; lucide: string }[] = [
+  { test: (s) => has(s, 'modelado', 'modeling'), lucide: 'lucide:database' },
+  { test: (s) => s === 'iac', lucide: 'lucide:blocks' },
+  { test: (s) => s === 'crm', lucide: 'lucide:users' },
   { test: (s) => has(s, 'dcat', 'rdf', 'json-ld', 'jsonld', 'shacl', 'semantic', 'linked data', 'interoper'), lucide: 'lucide:share-2' },
   { test: (s) => has(s, 'lineage', 'linaje', 'trazabilidad', 'traceab', 'scd', 'cdc'), lucide: 'lucide:git-compare' },
   { test: (s) => has(s, 'openmetadata', 'unity catalog', 'metadata', 'catalog', 'catálogo', 'glossary', 'glosario'), lucide: 'lucide:book-marked' },
@@ -233,8 +231,7 @@ function fallbackLucide(s: string): string {
   return 'lucide:sparkles';
 }
 
-export function getTech(label: string): TechIcon | null {
-  const s = label.toLowerCase().trim();
+function lookupTech(s: string): TechIcon {
   // Casos especiales: logo self-hosted y bandera.
   if (has(s, 'openmetadata')) return { img: '/img/tech/openmetadata.png', doc: 'https://docs.open-metadata.org/' };
   if (has(s, 'dcat-ap-es', 'dcat ap es', 'dcat-ap es')) return { icon: 'circle-flags:es', doc: 'https://datosgobes.github.io/DCAT-AP-ES/' };
@@ -249,4 +246,65 @@ export function getTech(label: string): TechIcon | null {
     if (t.test(s)) { doc = t.doc; break; }
   }
   return { lucide: fallbackLucide(s), doc };
+}
+
+const artwork: Record<string, TechIcon> = {
+  'sharepoint': { img: '/img/tech/sharepoint.svg' },
+  'powershell': { img: '/img/tech/powershell.svg' },
+  'airflow': { img: '/img/tech/airflow.png' },
+  'amazon api gateway': { img: '/img/tech/gateway.svg' },
+  'amazon dynamodb': { img: '/img/tech/dynamodb.svg' },
+  'amazon s3': { img: '/img/tech/s3.svg' },
+  'angular': { img: '/img/tech/angular.png' },
+  'apache airflow': { img: '/img/tech/airflow.png' },
+  'apache spark': { img: '/img/tech/spark.png' },
+  'apache superset': { img: '/img/tech/superset.png', doc: 'https://superset.apache.org/' },
+  'aws ec2': { img: '/img/tech/ec2.svg' },
+  'aws iot core': { img: '/img/tech/iot.svg', doc: 'https://docs.aws.amazon.com/iot/' },
+  'aws iot': { img: '/img/tech/iot.svg', doc: 'https://docs.aws.amazon.com/iot/' },
+  'aws lambda': { img: '/img/tech/lambda.svg' },
+  'bigquery': { img: '/img/tech/bigquery.svg', doc: 'https://cloud.google.com/bigquery/docs' },
+  'boto3': { img: '/img/tech/python.png' },
+  'ckan + extensiones': { img: '/img/tech/ckan.png' },
+  'ckan': { img: '/img/tech/ckan.png' },
+  'cloudwatch': { img: '/img/tech/cloudwatch.svg' },
+  'databricks asset bundles': { img: '/img/tech/databricks.png' },
+  'databricks': { img: '/img/tech/databricks.png' },
+  'delta lake': { img: '/img/tech/delta.svg' },
+  'dynamodb': { img: '/img/tech/dynamodb.svg' },
+  'git / gitlab / github': { img: '/img/tech/git.svg', doc: 'https://git-scm.com/doc' },
+  'git': { img: '/img/tech/git.svg', doc: 'https://git-scm.com/doc' },
+  'google bigquery': { img: '/img/tech/bigquery.svg', doc: 'https://cloud.google.com/bigquery/docs' },
+  'helm': { img: '/img/tech/helm.png' },
+  'java': { img: '/img/tech/java.png', doc: 'https://dev.java/' },
+  'json-ld': { img: '/img/tech/jsonld.png' },
+  'kubernetes': { img: '/img/tech/kubernetes.png' },
+  'lambda': { img: '/img/tech/lambda.svg' },
+  'mcp': { img: '/img/tech/mcp.png', doc: 'https://modelcontextprotocol.io/' },
+  'mlflow': { img: '/img/tech/mlflow.png' },
+  'model context protocol': { img: '/img/tech/mcp.png', doc: 'https://modelcontextprotocol.io/' },
+  'plumber': { img: '/img/tech/plumber.png', doc: 'https://www.rplumber.io/' },
+  'podman': { img: '/img/tech/podman.png' },
+  'postgresql': { img: '/img/tech/postgresql.png' },
+  'pyspark': { img: '/img/tech/spark.png' },
+  'python': { img: '/img/tech/python.png' },
+  'r / plumber': { img: '/img/tech/r.png' },
+  'r': { img: '/img/tech/r.png' },
+  'rdf': { img: '/img/tech/rdf.png' },
+  'rxjs': { img: '/img/tech/rxjs.png' },
+  'sns': { img: '/img/tech/sns.svg' },
+  'solr': { img: '/img/tech/solr.png' },
+  'spark': { img: '/img/tech/spark.png' },
+  'spring boot': { img: '/img/tech/springboot.svg', doc: 'https://spring.io/projects/spring-boot' },
+  'ssm': { img: '/img/tech/ssm.svg' },
+  'streamlit': { img: '/img/tech/streamlit.svg' },
+  'superset': { img: '/img/tech/superset.png', doc: 'https://superset.apache.org/' },
+  'typescript': { img: '/img/tech/typescript.png' },
+  'unity catalog': { img: '/img/tech/unity.svg' },
+  'vaadin': { img: '/img/tech/vaadin.png', doc: 'https://vaadin.com/docs' },
+};
+
+export function getTech(label: string): TechIcon {
+  const key = label.trim().toLowerCase();
+  return { ...lookupTech(key), ...artwork[key] };
 }
